@@ -4,7 +4,6 @@ In order to run this application on your local system, you'll need to fulfill a 
 ## Requirements
 * Your system should have [node.js](https://nodejs.org/en/) installed. This application was made using v14.18.1, but the current LTS version should work. 
 * You should have [Node Package Manager](https://www.npmjs.com/)(npm) installed. This is usually installed along with node.js, and you won't have to install it manually. This application was made using v6.14.15 but it should work with any v6.x.x installation. You can also use [PNPm](https://pnpm.io/) or [Yarn](https://yarnpkg.com/) if you wish. 
-* For database, if you are using a cloud-hosted MongoDB instance, there is no setup required, but if you are going with the local instance, you should install [MongoDB Community Server](https://www.mongodb.com/try/download/community?tck=docs_server) and [MongoDB Compass](https://www.mongodb.com/try/download/compass)(optional) if you want to view data on your database through a graphical interface. 
 
 That's all you need to run the application on your system. Next, we move on to package installations for the project. 
 
