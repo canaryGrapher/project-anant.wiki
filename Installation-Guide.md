@@ -14,13 +14,16 @@ All system binaries were installed in the previous step, but you still need to i
 
 [![586abf6db6fc1117b60b2753](https://img.shields.io/badge/Download%20now-55FF55?style=for-the-badge)](https://github.com/canaryGrapher/project-anant.git)
 
-The button above would download you a ZIP file containing the code for the front-end web application. You'll need to unzip it and move it to the desired location on your disk.
+The button above would download you a ZIP file containing the code for the frontend web application. You'll need to unzip it and move it to the desired location on your disk.
 Now, open the downloaded folder in your terminal/command prompt and enter the command `npm install`. or if you are using _Yarn_ or _PNPm_, you can change the command accordingly. 
 
 ![image](https://user-images.githubusercontent.com/27415791/173484380-bc769559-d3b7-4058-ba9c-e3d71d47973f.png)
 
 This will take a while, so sit back and relax. After this is done, there are chances that you might encounter some dependency vulnerability alerts, but it is advisable to leave them as it is unless you know what you are doing. That's it. Your web application is installed. 
 
-To start your application, type `npm start` and your application will be accessible on http://localhost:3000 on you browser.
 
-Keep in mind that this is only the front-end of the application and you'll need to install that back-end files too, if you haven't already done that. 
+### Starting the application
+To start your application, type `npm run dev` and your application will be accessible on http://localhost:3000 on you browser.
+
+### Backend installation
+Keep in mind that this is only the frontend of the application and you'll need to install that backend files too, if you haven't already done that. 
