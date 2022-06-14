@@ -27,4 +27,4 @@ Refer [Setting up the environment variables](https://github.com/canaryGrapher/pr
 To start your application, type `npm run dev` and your application will be accessible on http://localhost:3000 on you browser.
 
 ## Backend installation
-Keep in mind that this is only the frontend of the application and you'll need to install that backend files too, if you haven't already done that. 
+Keep in mind that this is only the frontend of the application and you'll need to install that [backend files](https://github.com/canaryGrapher/project-anant-backend) too, if you haven't already done that. 
