@@ -10,7 +10,7 @@ That's all you need to run the application on your system. Next, we move on to p
 ## Package installation
 All system binaries were installed in the previous step, but you still need to install the packages required by the project. But before that, you need to install the files for the application. These can be downloaded from the button below. 
 
-[![586abf6db6fc1117b60b2753](https://img.shields.io/badge/Download%20now-55FF55?style=for-the-badge)](https://github.com/canaryGrapher/project-anant.git)
+[![586abf6db6fc1117b60b2753](https://img.shields.io/badge/Download%20now-55FF55?style=for-the-badge)](https://github.com/canaryGrapher/project-anant/archive/refs/heads/main.zip)
 
 The button above would download you a ZIP file containing the code for the frontend web application. You'll need to unzip it and move it to the desired location on your disk.
 Now, open the downloaded folder in your terminal/command prompt and enter the command `npm install`. or if you are using _Yarn_ or _PNPm_, you can change the command accordingly. 
