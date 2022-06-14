@@ -1,4 +1,3 @@
-# Installation
 **Installing the project on your local system/network**
 In order to run this application in on your local system, you'll need to meet a few requirements. 
 
@@ -21,6 +20,8 @@ Now, open the downloaded folder in your terminal/command prompt and enter the co
 
 This will take a while, so sit back and relax. After this is done, there are chances that you might encounter some dependency vulnerability alerts, but it is advisable to leave them as it is unless you know what you are doing. That's it. Your web application is installed. 
 
+### Setting up the environment files
+Refer [Setting up the environment variables](https://github.com/canaryGrapher/project-anant/wiki/Setting-up-the-environment-variables) for this step. 
 
 ### Starting the application
 To start your application, type `npm run dev` and your application will be accessible on http://localhost:3000 on you browser.
