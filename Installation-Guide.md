@@ -1,5 +1,5 @@
-**Installing the project on your local system/network**
-In order to run this application in on your local system, you'll need to meet a few requirements. 
+## Installing the project on your local system/network
+In order to run this application on your local system, you'll need to fulfill a few requirements. 
 
 ### Requirements
 * Your system should have [node.js](https://nodejs.org/en/) installed. This application was made using v14.18.1, but the current LTS version should work. 
